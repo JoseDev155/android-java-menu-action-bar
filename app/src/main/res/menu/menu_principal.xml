@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/add"
+        android:title="@string/add_text"
+        android:icon="@android:drawable/ic_menu_add"
+        android:orderInCategory="1"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/search"
+        android:title="@string/search_text"
+        android:icon="@android:drawable/ic_menu_search"
+        android:orderInCategory="3"
+        app:showAsAction="ifRoom|withText" />
+    <item
+        android:id="@+id/edit"
+        android:title="@string/edit_text"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:orderInCategory="2"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/delete"
+        android:title="@string/delete_text"
+        android:orderInCategory="4"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/actions_settings"
+        android:title="@string/settings_text"
+        android:orderInCategory="10"
+        app:showAsAction="never" />
+</menu>

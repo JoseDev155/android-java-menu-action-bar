@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">JR-MenuActionBar</string>
+    <string name="add_text">Agregar</string>
+    <string name="search_text">Buscar</string>
+    <string name="edit_text">Modificar</string>
+    <string name="delete_text">Eliminar</string>
+    <string name="settings_text">Configurar</string>
+    <string name="info_ini">Selecciona una opcion del Menu</string>
+</resources>
